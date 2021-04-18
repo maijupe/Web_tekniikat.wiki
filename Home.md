@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<head>
+*// <head>
     <title>Maiju Pekkarinen</title>
-</head>
+</head> *//
 <body>
     <h1>Maiju Pekkarinen</h1>
     <p>Olen valmistunut <a href="https://www.jyu.fi/hytk/fi/laitokset/mutku/oppiaineet/musiikkikasvatus">Jyväskylän yliopistosta</a> musiikin, ranskan ja käsityön opettajaksi. Asun Jyväskylässä ja teen tällä hetkellä opettajan sijaisuuksia. Opiskelu oli mahtavaa, mutta työ ei vastannut odotuksiani muuttuneessa koulumaailmassa. Tavoitteeni on valmistua <b>tieto- ja viestintätekniikan insinööriksi,</b> sillä alalla on kiinnostavia työmahdollisuuksia ja työ tarjoaa mielenkiintoisia haasteita.</p>
