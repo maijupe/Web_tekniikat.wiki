@@ -9,4 +9,4 @@
     <p>Opiskelin harrastusteni pohjalta edellisen ammattini. Harrastukseni ovat pitkälti luovaa tekemistä, musiikkia ja käsitöitä. Työtehtävissä sen sijaan pidän loogisuudesta ja selkeistä tavoitteista. Pitkäaikaisia harrastuksiani ovat:</p>
 <ul><li>Neulominen</li><li>Huilun- ja pianonsoitto</li><li>Laulaminen</li><li>Ruoanlaitto</li><li>Yrttien kasvatus</li></ul>
 <h2>Yhteystiedot</h2>
-<p><em>Email:maiju.pekkarinen@gmail.com</em><br><em>Puh. 0440102639</em></p></body>
+<p><em>Email: maiju.pekkarinen@gmail.com</em><br><em>Puh. 0440102639</em></p></body>
